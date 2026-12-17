@@ -1,10 +1,6 @@
 ---
 ---
 
-@use 'abstracts/variables' with (
-  $theme: '{{ site.theme_mode }}'
-);
-
 /* prettier-ignore */
 @use 'main
 {%- if jekyll.environment == 'production' -%}
@@ -18,10 +14,12 @@
    Site Title Customization
    ========================== */
 
-#sidebar {
-  .site-title {
-    color: #B8F2D8 !important;
-    -webkit-text-fill-color: #B8F2D8;
-    -webkit-text-stroke: 1px #397D68;
-  }
+.site-title {
+  color: #B8F2D8 !important;
+    webkit-text-fill-color: #B8F2D8;
+    webkit-text-stroke: 1px #397D68;
+}
+
+.site-subtitle {
+  color: #B8F2D8 !important;
 }
